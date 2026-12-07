@@ -1,0 +1,6 @@
+{
+  "name": "Orane AI — Enterprise Growth Intelligence Platform",
+  "description": "AI-powered B2B enterprise sales intelligence, lead discovery, SAP solution advisory, CRM pipeline, retention, forecasting, and growth analytics platform for Orane Consulting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
